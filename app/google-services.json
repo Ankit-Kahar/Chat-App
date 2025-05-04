@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1027352859684",
+    "firebase_url": "https://chat-app-24bce-default-rtdb.firebaseio.com",
+    "project_id": "chat-app-24bce",
+    "storage_bucket": "chat-app-24bce.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1027352859684:android:9c2ff3dfffabf1484674b1",
+        "android_client_info": {
+          "package_name": "com.av.avmessenger"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1027352859684-h5dj1v79p7ippl9b27dk0cat4994bcsl.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.av.avmessenger",
+            "certificate_hash": "4999640337d896cf1d6b5be67eb3c3492d5c30d4"
+          }
+        },
+        {
+          "client_id": "1027352859684-niqjradm1h0509dtllvseqn133eibkv6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyANEvF6HOEI2c-g716PQWzApYr6DbIIdkM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1027352859684-niqjradm1h0509dtllvseqn133eibkv6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,62 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    tools:context=".setting">
+
+    <!-- Profile Image -->
+    <ImageView
+        android:id="@+id/settingprofile"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="32dp"
+        android:layout_marginBottom="16dp"
+        android:scaleType="centerCrop"
+        android:contentDescription="Profile Image"
+        app:srcCompat="@drawable/photocamera"
+        android:background="@drawable/circle_shape"/>
+
+    <EditText
+        android:id="@+id/settingname"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:hint="Enter Name"
+        android:inputType="textPersonName"
+        android:textColorHint="@color/black"
+        android:padding="12dp"
+        android:background="@drawable/edittext_background"
+        android:textColor="@color/black"/>
+
+    <EditText
+        android:id="@+id/settingstatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:layout_marginTop="20dp"
+        android:layout_below="@id/settingname"
+        android:hint="Enter Status"
+        android:inputType="text"
+        android:textColorHint="@color/black"
+        android:padding="12dp"
+        android:background="@drawable/edittext_background"
+        android:textColor="@color/black"/>
+
+    <Button
+        android:id="@+id/donebutt"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_alignParentBottom="true"
+        android:layout_marginTop="24dp"
+        android:layout_marginBottom="32dp"
+        android:text="Save"
+        android:textColor="@color/black"
+        android:textAllCaps="false"
+        android:textSize="18sp"
+        android:padding="12dp"
+        android:background="@drawable/button_modify"/>
+
+</RelativeLayout>
