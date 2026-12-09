@@ -49,7 +49,7 @@ public class UserAdpter extends RecyclerView.Adapter<UserAdpter.viewholder> {
             Picasso.get()
                     .load(imageUrl)
                     .placeholder(R.drawable.man)// Placeholder image while loading
-                    .error(R.drawable.empty_background)              // Error image if loading fails
+                    .error(R.drawable.man)              // Error image if loading fails
                     .into(holder.userimg);
         } else {
             // Load a default image if the profile picture URL is missing
